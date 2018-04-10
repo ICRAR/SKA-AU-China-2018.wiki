@@ -1,7 +1,7 @@
-![](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/shao.png)
+![Shanghai Astronomical Observatory, CAS](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/shao.png)
 
-![](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/Eridanus.png)
+![Eridanus](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/Eridanus.png)
 
-![](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/icrar.jpg)
+![International Centre for Radio Astronomy Research](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/icrar.jpg)
 
-![](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/csiro.jpg)
+![CSIRO](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/logos/csiro.jpg)
