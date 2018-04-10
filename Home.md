@@ -11,6 +11,9 @@ development in the next five years.
 
 Taking in account such a practical focus, the workshop was conducted in a hackathon” style.
 
+The workshop looked at the following work packages:
+[Work Package 1 - Data Transfer](home)
+
 # Useful Pages
 * [[How To Guides|How-To-Guides]]
 * [Github Wiki Articles](https://help.github.com/categories/wiki/)
