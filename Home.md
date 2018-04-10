@@ -15,7 +15,7 @@ The workshop looked at the following work packages:
 - [Work Package 1 - Data Transfer](Work-Package-1-Data-Transfer)
 - [Work Package 2 - Pipelines](Work-Package-2-Pipelines)
 - [Work Package 3 - Data Management](Work-Package-3-Data-Management)
-- [Work Package 4 - Hardware/Software co-design](Work-Package-4-Hardware-Software-co-design)
+- [Work Package 4 - Hardware/Software co-design](Work-Package-4-Hardware---Software-co-design)
 - [Work Package 5 - Integration and Acceptance Testing](Work-Package-5-Integration-and-Acceptance-Testing)
 
 # Useful Pages
