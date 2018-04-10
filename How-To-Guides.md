@@ -4,4 +4,4 @@
 Follow the instructions on how to [create a GitHub account](https://services.github.com/on-demand/intro-to-github/create-github-account)
 
 ## Get write permission
-Email @kevinvinsen and give him you GitHub user id
+Email [Kevin Vinsen](mailto:kevin.vinsen@icrar.org) and give him you GitHub user id
