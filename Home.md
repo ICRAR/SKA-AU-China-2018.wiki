@@ -11,7 +11,7 @@ development in the next five years.
 
 Taking in account such a practical focus, the workshop was conducted in a hackathon” style.
 
-The workshop looked at the following work packages:
+The workshop was broken down into the following work packages:
 - [Work Package 1 - Data Transfer](Work-Package-1-Data-Transfer)
 - [Work Package 2 - Pipelines](Work-Package-2-Pipelines)
 - [Work Package 3 - Data Management](Work-Package-3-Data-Management)
