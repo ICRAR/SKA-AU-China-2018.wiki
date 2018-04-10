@@ -1,1 +1,1 @@
-Testing the sidebar
+![eridanus](https://s3-ap-southeast-2.amazonaws.com/icrar.org/wp-content/uploads/2016/12/27083822/Eridanus-Logo-Colour-Landscape-e1480642536203.png)
