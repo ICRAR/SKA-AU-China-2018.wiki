@@ -6,3 +6,6 @@ Follow these instructions on how to [create a GitHub account](https://services.g
 ## Get write permission
 Email [Kevin Vinsen](mailto:kevin.vinsen@icrar.org) and give him your GitHub user id.
 I don't know of a way of allowing general access to an Organisation's repositories - if you do tell [me](mailto:kevin.vinsen@icrar.org).
+
+## Markdown Format
+The markdown language is explained [here](https://guides.github.com/features/mastering-markdown/)
