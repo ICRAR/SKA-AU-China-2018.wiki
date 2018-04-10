@@ -1,1 +1,2 @@
 ![eridanus](https://s3-ap-southeast-2.amazonaws.com/icrar.org/wp-content/uploads/2016/12/27083822/Eridanus-Logo-Colour-Landscape-e1480642536203.png)
+![csiro](http://www.atnf.csiro.au/research/conferences/2012/SCCSV/20090616_CSIRO_logo_RGB_colour_medium.png)
