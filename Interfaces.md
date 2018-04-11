@@ -9,7 +9,7 @@ TODO
 
 See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/datamanagement/ngas-plugins)
 
-Source extractor `kickoff_source_extractor.py` to call `runPipeline.sh FileID`
+Source extractor `kickoff_source_extractor.py` to call `trigger_pipeline.py`
 
 **Catalogue Access**
 
