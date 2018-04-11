@@ -18,15 +18,15 @@ TopCat access TAP server at <http://202.127.29.97:8888/casda_vo_tools/tap>
 # Pipelines
 See [Pipeline-Interfaces.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Pipeline-Interfaces.txt)
 
-**Run pipeline**
+**Trigger pipeline**
 
-`runPipeline.sh FileID`
+`python trigger_pipeline.py --configfile /home/cwu/data/config/single_config.txt`
 
 Will initiate the pipeline and load the data referenced by `FileID` from NGAS for processing.
 
 **Retrieve from NGAS**
 
-`ngas-get-askap-image.py`
+`ngas-get-files.py`
 
 **Archive Product**
 
