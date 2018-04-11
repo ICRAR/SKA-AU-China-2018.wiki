@@ -3,7 +3,6 @@ The objective is to verify that pipeline processing products are as expected. Th
 
 # Approach
 
-
 # Use cases
 Listed in order or priority
 
