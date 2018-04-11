@@ -18,6 +18,9 @@ The workshop was broken down into the following work packages:
 - [Work Package 4 - Hardware/Software co-design](Work-Package-4-Hardware---Software-co-design)
 - [Work Package 5 - Integration and Acceptance Testing](Work-Package-5-Integration-and-Acceptance-Testing)
 
+The following picture shows the data flow:
+![SHAO workshop data flow](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/images/SHAO%20Workshop%20Data%20Flow.png)
+
 # Useful Pages
 * [[How To Guides|How-To-Guides]]
 * [Github Wiki Articles](https://help.github.com/categories/wiki/)
