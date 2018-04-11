@@ -9,6 +9,10 @@ See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/da
 
 Source extractor `kickoff_source_extractor.py` to call `runPipeline.sh FileID`
 
+**Catalogue Access**
+
+TopCat access TAP server at <http://202.127.29.97:8888/casda_vo_tools/tap>
+
 # Pipelines
 See [Pipeline-Interfaces.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Pipeline-Interfaces.txt)
 
