@@ -20,9 +20,11 @@ See [Pipeline-Interfaces.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/ma
 
 **Trigger pipeline**
 
-`python trigger_pipeline.py --configfile /home/cwu/data/config/single_config.txt`
+`python trigger_pipeline.py --imglist singleSource.fits --parset selavy-singleSource.in`
 
-Will initiate the pipeline and load the data referenced by `FileID` from NGAS for processing.
+Will initiate the pipeline and load the data referenced by `imglist` from local disk.
+
+This will need to be integrated to use NGAS (TODO)
 
 **Retrieve from NGAS**
 
