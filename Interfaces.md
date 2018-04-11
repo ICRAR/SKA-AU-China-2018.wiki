@@ -1,0 +1,29 @@
+Overview of relevant interfaces - see separate work package areas for details.
+
+# Data Transfer
+
+# Data Management
+**Trigger processing**
+
+See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/datamanagement/ngas-plugins)
+
+Source extractor `kickoff_source_extractor.py` to call `runPipeline.sh FileID`
+
+# Pipelines
+See [Pipeline-Interfaces.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Pipeline-Interfaces.txt)
+
+**Run pipeline**
+
+`runPipeline.sh FileID`
+
+Will initiate the pipeline and load the data referenced by `FileID` from NGAS for processing.
+
+**Retrieve from NGAS**
+
+`ngas-get-askap-image.py`
+
+**Archive Product**
+
+The pipeline will store `selavy-results.components.xml` in NGAS. Content type `Content-Type: application/VOTABLE`.
+
+# 
