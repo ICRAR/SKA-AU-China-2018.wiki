@@ -2,6 +2,8 @@ Overview of relevant interfaces - see separate work package areas for details.
 
 # Data Transfer
 
+TODO
+
 # Data Management
 **Trigger processing**
 
@@ -30,4 +32,8 @@ Will initiate the pipeline and load the data referenced by `FileID` from NGAS fo
 
 The pipeline will store `selavy-results.components.xml` in NGAS. Content type `Content-Type: application/VOTABLE`.
 
-# 
+# Hardware/Software co-design
+
+**Monitoring Execution**
+
+TODO
