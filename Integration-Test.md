@@ -5,7 +5,6 @@ The objective is to verify that pipeline processing products are as expected. Th
 Initial target is to perform a source finding operation.
 
 Load data and process - 
-
 * in the first instance this can be a file currently stored in local NGAS instance
 * preference is to have the completion of data transfer from Pawsey to local NGAS trigger processing
 * processing completes and archives data products 
@@ -16,7 +15,8 @@ Load data and process -
 Listed in order or priority
 
 ## Source Finding
-
+Input -
+* image file with bright single source, [singleSource.fits](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/singleSource.fits)
 
 ## Continuum Image ASKAP
 
