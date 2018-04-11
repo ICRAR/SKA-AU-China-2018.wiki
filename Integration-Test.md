@@ -5,7 +5,7 @@ The objective is to load and process data and to verify that pipeline processing
 
 Load data and process - 
 * in the first instance this can be a file currently stored in local NGAS instance
-* preference is to have the completion of data transfer from Pawsey to local NGAS trigger processing
+* preference is to have the completion of data transfer from Pawsey to local NGAS trigger processing (this has now been dropped due to the need to change production code at Pawsey) 
 * processing completes and archives data products 
 * examine data products
 * test succeeds if data products as expected, otherwise fails
