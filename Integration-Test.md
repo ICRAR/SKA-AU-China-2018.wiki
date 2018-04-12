@@ -59,6 +59,10 @@ This can be examined by eye or include programatic comparison in test script.
 
 ## Continuum Image ASKAP
 
+Perform an imaging operation on askap data (see [pipelines functional test notes](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/Simple-integration-test.txt)).
+
+**Integration entry point** [`src/integration/code/askap-test1-export-graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/integration/code/askap-test1-export-graph.py)
+
 ## Continuum Image MWA
 
 ## Spectral Line MWA
