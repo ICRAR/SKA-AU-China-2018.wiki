@@ -66,9 +66,12 @@ See [Pipeline-Interfaces.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/ma
 
 **Trigger pipeline**
 
-`python trigger_pipeline.py --imglist singleSource.fits --parset selavy-singleSource.in`
+WP5 will initiate the pipeline and load the data referenced by `imglist` from local disk
 
-Will initiate the pipeline and load the data referenced by `imglist` from local disk.
+    python trigger_pipeline.py
+      --imglist /home/ska_au_china_2018/SKA-AU-China-2018/src/pipelines/Simple_Selavy_Test/selavy-fits-list.txt
+      --nodelist 192.168.0.101,192.168.0.102,192.168.0.103,192.168.0.104
+      --masterport 8002
 
 This will need to be integrated to use NGAS (TODO)
 
