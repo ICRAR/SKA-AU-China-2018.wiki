@@ -5,7 +5,7 @@ There was discussion on how to version the interfaces to ensure compliance and c
 It is important that _any_ changes to the interfaces are documented here _before_ they are deployed and dependent teams are informed of the changes.
 
 # Data Transfer
-TODO
+* There will be an archive_event trigger (currently a WIP) in the SHAO NGAS server which will, once all files for an observation have arrived, trigger the ASKAP or MWA pipelines. Specifically it will execute the appropriate bash script and pass the observation identifier as well as the list of files that the observation needs.
 
 **dependent on: None** | **has dependents: integration**
 
