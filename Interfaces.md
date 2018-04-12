@@ -5,10 +5,15 @@ There was discussion on how to version the interfaces to ensure compliance and c
 It is important that _any_ changes to the interfaces are documented here _before_ they are deployed and dependent teams are informed of the changes.
 
 # Data Transfer
-
 TODO
 
+**dependent on: None** | **has dependents: integration**
+
 # Data Management
+NEEDS_WORK
+
+**dependent on:** | **has dependents:**
+
 **Trigger processing**
 
 See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/datamanagement/ngas-plugins)
@@ -20,6 +25,8 @@ Source extractor `kickoff_source_extractor.py` to call `trigger_pipeline.py`
 TopCat access TAP server at <http://202.127.29.97:8888/casda_vo_tools/tap>
 
 # Pipelines
+**dependent on:** | **has dependents:**
+
 See [Pipeline-Interfaces.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Pipeline-Interfaces.txt)
 
 **Trigger pipeline**
@@ -39,7 +46,8 @@ This will need to be integrated to use NGAS (TODO)
 The pipeline will store `selavy-results.components.xml` in NGAS. Content type `Content-Type: application/VOTABLE`.
 
 # Hardware/Software co-design
+TODO
+
+**dependent on:** | **has dependents:**
 
 **Monitoring Execution**
-
-TODO
