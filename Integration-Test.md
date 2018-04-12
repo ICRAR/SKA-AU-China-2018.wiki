@@ -9,17 +9,19 @@ In the first instance we will process a file currently stored in local NGAS inst
 
 The preference is to have the completion of data transfer from Pawsey to local NGAS trigger processing.
 
+The test should run automatically and consists of the following main steps:
+
 **Transfer data from Pawsey to SHAO NGAS**
 
 * once file transfers are complete 'event' is fired to run NGAS plugin [`src/datamanagement/ngas-plugins/kickoff_source_extractor.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/datamanagement/ngas-plugins/kickoff_source_extractor.py)
-* this calls the wrapper [`<test>_export_script.py`](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/integration/code) to initiate **load data and process**.
+* this calls a wrapper [`<test>_export_graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/integration/code) to initiate **load data and process** passing the relevant `obs_ids`.
 
 **Load data and process**
 
-* extract nominated file(s) from NGAS
-* initialise env
-* call processing task and [`wait_for_file`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/integration/code/integration_common/wait_for_file_drop.py) result data product(s)
-* processing completes - archives data products to NGAS
+The `<test>_export_graph.py` script will:
+* download the nominated file(s) from NGAS identified by the given `obs_ids`
+* call processing task which will process the data files and archive results in NGAS
+* wait for the result(s) to be produced, [`wait_for_file`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/integration/code/integration_common/wait_for_file_drop.py)
 
 **Verification**
 
