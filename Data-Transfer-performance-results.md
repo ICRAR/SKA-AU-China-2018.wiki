@@ -13,7 +13,7 @@ Initial performance was:
 * FE1, FE2 & FE3 nodes had TCP kernel paramters increased to 64 MBytes
 * single-flow iperf to Canberra server gave 4.6 Gbps over 30 seconds.. up to 5.95Gbps
 
-# Still problems - FE1 and FE2 nodes unable to communicate with master.SHAO
+## Still problems - FE1 and FE2 nodes unable to communicate with master.SHAO
 * Debugging took a while... connectivity OK to SHAO gateway address
 * Conclusion: a problem with firewalling on master.SHAO
 * Firewalling changed to white-list FE1, FE2 and FE3 nodes (plus a test server at MRO)
@@ -22,4 +22,14 @@ Initial performance was:
 * single stream performance of 1.95 Gbps averae over 10 minutes with RTT of 271ms
 * performance peaking at around 2.4 Gbps single stream
 * performed parallel iperf3 tests
+** best seems to be -P12 (12 parallel streams) - 2.73Gbps from FE2 to master-SHAO
+
+## Repeated tests on Thursday morning
+* -P12 from ASKAP NGAS host to master.SHAO achieved 1.04 Gbps
+* -P12 from FE1 to master.SHAO achieved 2.91Gbps
+
+## obsdownload tests performed - starting Wednesday afternoon
+* Single stream to master.SHAO achieves about 271 Mbps
+* 20 parallel transfers (-t 20) achieved 2.08 Gbps transfer over 1 minute
+* Repeated Thursday morning 1.8 Gbps over 7m20s transfer, 1.7Gbps over 1 minute (-t 20)
 
