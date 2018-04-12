@@ -30,7 +30,7 @@ See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/da
 
 1. `wget http://202.127.97.97:7777/RETRIEVE?file_id=<file_id>`
 
-Different pipelines will require different files. They will know the file IDs for each of the files they need to retrieve.
+Different pipelines will require different files. They will know the file IDs for each of the files they need to retrieve because they will be communicated during pipeline triggering.
 
 ### Pipeline pushing data into NGAS
 
