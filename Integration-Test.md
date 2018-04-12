@@ -20,7 +20,7 @@ The preference is to have the completion of data transfer from Pawsey to local N
 
 **Verification**
 
-* examine data products
+* examine data products via _topcat_
 * test succeeds if data products as expected, otherwise fails
 
 # Use cases
