@@ -21,6 +21,16 @@ See the [Interfaces Page](https://github.com/ICRAR/SKA-AU-China-2018/wiki/Interf
 
 To interactively access data we recommend either [Aladin](http://aladin.u-strasbg.fr/AladinDesktop/) or [TopCat](http://www.star.bris.ac.uk/~mbt/topcat/)
 
+In TopCat please follow these steps:
+1. Click on the tables icon
+1. Enter the TAP address above into the TAP URL field.
+1. Click the "Use Service" button
+1. In the top panel, select the ivoa.obscore table
+1. In the bottom panel, click Examples > Full Table
+1. CLick Run Query
+1. The main window will appear woioth a new tbale listed. Douoble click this table to see the file list.
+1. To download the data on the SHAO network, copy the access_url value for a row and download from that web address.
+
 For automated access use the [retrieve_data_product.py](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/datamanagement/retrieve_data_product.py) sample script to find and download a file. 
 
 	usage: retrieve_data_product.py [-h] file_id destination_directory
