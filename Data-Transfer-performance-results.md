@@ -1,0 +1,25 @@
+# Initial Performance
+Initial performance was:
+* OK/Poor from Canberra Server to master.SHAO (about 100Mbps single stream)
+* Poor from Pawsey MWA FE nodes to Canberra serve (94 Mbps single stream)
+* Not working from MWA FE servers to master.shao (no ping or ssh or iperf)
+* OK from ASKAP server to master.SHAO (evidence of 500 Mbps ngastransfer performance)
+
+## A number of changes were performed on Tuesday afternoon:
+* increased kernel TCP parameters on master.SHAO
+* Parallel transfers... -P50 achieved 1.55 Gbps
+
+## Changes overnight on PE1 & FE2 nodes
+* FE1, FE2 & FE3 nodes had TCP kernel paramters increased to 64 MBytes
+* single-flow iperf to Canberra server gave 4.6 Gbps over 30 seconds.. up to 5.95Gbps
+
+# Still problems - FE1 and FE2 nodes unable to communicate with master.SHAO
+* Debugging took a while... connectivity OK to SHAO gateway address
+* Conclusion: a problem with firewalling on master.SHAO
+* Firewalling changed to white-list FE1, FE2 and FE3 nodes (plus a test server at MRO)
+
+## ping, ssh & iperf now work from FE2 node to master.SHAO
+* single stream performance of 1.95 Gbps averae over 10 minutes with RTT of 271ms
+* performance peaking at around 2.4 Gbps single stream
+* performed parallel iperf3 tests
+
