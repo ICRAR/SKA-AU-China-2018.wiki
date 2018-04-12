@@ -101,7 +101,7 @@ Perform an imaging operation on askap data (see [pipelines functional test notes
 **Input**
 * UVfits files at ...
 
-** Output**
+**Output**
 * Produces measurement sets as ...
 
 **Expected result**
