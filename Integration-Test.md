@@ -52,10 +52,8 @@ Perform a source finding operation (see [pipelines functional test notes](https:
 * components catalogue - xml/VO format, as in [`src/pipelines/Simple_Selavy_Test/selavy-results.components.xml`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-results.components.xml)
 
 **Pass when**
-
-The RA/Dec and flux values (flux_peak, flux_int) in the output files are the same as those in the expected result files (above).
-
-This can be examined by eye or include programatic comparison in test script.
+* The RA/Dec and flux values (flux_peak, flux_int) in the output files are the same as those in the expected result files (above).
+* This can be examined by eye or include programatic comparison in test script.
 
 ## Continuum Image ASKAP
 
@@ -73,9 +71,38 @@ Perform an imaging operation on askap data (see [pipelines functional test notes
 * TODO
 
 **Pass when**
-
-TODO
+* TODO
 
 ## Continuum Image MWA
+Perform an imaging operation on MWA data.
+
+**Integration entry point** TODO
+
+**Input**
+* TODO
+
+**Output**
+* TODO
+
+**Expected result**
+* TODO
+
+**Pass when**
+* TODO
 
 ## Spectral Line MWA
+Perform an imaging operation on MWA data.
+
+**Integration entry point** TODO
+
+**Input**
+* TODO
+
+**Output**
+* TODO
+
+**Expected result**
+* TODO
+
+**Pass when**
+* TODO
