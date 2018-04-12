@@ -55,6 +55,24 @@ Perform a source finding operation (see [pipelines functional test notes](https:
 * The RA/Dec and flux values (flux_peak, flux_int) in the output files are the same as those in the expected result files (above).
 * This can be examined by eye or include programatic comparison in test script.
 
+## Source Finding with NGAS interaction
+Perform source-finding on an image retrieved from NGAS, and store the resulting components catalogue into NGAS. This can be used within the integration test to verify the result and (ultimately) display along with the image.
+
+**Integration Entry point**
+* TBC
+
+**Inputs**
+* Script is provided with an NGAS FileID of the image to be searched. See [`src/pipelines/datasets-for-tests.txt`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/datasets-for-tests.txt) for example FileIDs.
+
+**Outputs**
+* Selavy should create a selavy-results.new.components.xml file, that should be uploaded to NGAS. This should be the FileID that appears in NGAS once it is uploaded.
+
+**Expected result**
+* As above, this catalogue should match the reference catalogue.
+
+**Pass when**
+* Apply same tests as first Selavy test suite, after downloading the created catalogue from NGAS.
+
 ## Continuum Image ASKAP
 
 Perform an imaging operation on askap data (see [pipelines functional test notes](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/Simple-integration-test.txt)).
