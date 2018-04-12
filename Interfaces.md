@@ -1,5 +1,9 @@
 Overview of relevant interfaces - see separate work package areas for details.
 
+There was discussion on how to version the interfaces to ensure compliance and compatibility and we decided that for such a short time frame the overhead of a formal system for a small number of interfaces was not worth the effort. Instead, here we will document the essentials of the interfaces and the dependencies between them.
+
+It is important that _any_ changes to the interfaces are documented here _before_ they are deployed and dependent teams are informed of the changes.
+
 # Data Transfer
 
 TODO
