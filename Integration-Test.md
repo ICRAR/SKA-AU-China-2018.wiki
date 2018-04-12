@@ -63,6 +63,19 @@ Perform an imaging operation on askap data (see [pipelines functional test notes
 
 **Integration entry point** [`src/integration/code/askap-test1-export-graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/integration/code/askap-test1-export-graph.py)
 
+**Input**
+* TODO
+
+**Output**
+* TODO
+
+**Expected result**
+* TODO
+
+**Pass when**
+
+TODO
+
 ## Continuum Image MWA
 
 ## Spectral Line MWA
