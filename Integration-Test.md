@@ -38,7 +38,7 @@ Perform a source finding operation (see [pipelines functional test notes](https:
 **Integration entry point** [`src/integration/code/sf-test1-export-graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/integration/code/sf-test1-export-graph.py)
 
 **Input**
-* a 512x512 pixel image with a single component at the centre, [`src/pipelines/singleSource.fits`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/singleSource.fits)
+* a 512x512 pixel image with a single component at the centre, [`src/pipelines/Simple_Selavy_Test/singleSource.fits`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/singleSource.fits)
 * parset for configuration, [`src/pipelines/Simple_Selavy_Test/selavy-singleSource.in`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-singleSource.in)
 * input files are specified in [`src/pipelines/Simple_Selavy_Test/selavy-fits-list.txt`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-fits-list.txt) one file per line
 
