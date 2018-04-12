@@ -45,12 +45,24 @@ if mwa:
    Check local data structure for metadata info about obs_id
    if no info:
       get file list metadata from http://mwa-metadata01.pawsey.org.au/metadata/obs?obs_id=[obs_id]
-      store file list metadata in local data structure`
+      store file list metadata in local data structure
    mark file as being received in local data structure
    if this was the last file:
       get mwa obscore metadata from VO TAP service http://vo.mwatelescope.org:8000/mwa_asvo/tap
       insert obscore record into shaoska database
-   trigger pipeline script ()
+   trigger pipeline script (kevin's script) passing in obs_id and all filenames
+
+elseif askap:
+   Obtain obs_id from file_id (use "observation-xxx-...") 
+   Check local data structure for metadata info about obs_id
+   if no info:
+      get obscore metadata from https://casda.csiro.au/casda_vo_tools/tap  (this also provides file_list info)
+      store file list metadata in local data structure
+      store obscore metadata in local data structure
+   mark file as being received in local data structure
+   if this was the last file:
+      insert obscore record into shaoska database
+`
 
 See Also:
 [Data-Transfer-performance-results](Data-Transfer-performance-results)
