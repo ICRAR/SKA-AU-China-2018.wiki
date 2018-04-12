@@ -12,7 +12,7 @@ It is important that _any_ changes to the interfaces are documented here _before
 # Data Management
 NEEDS_WORK
 
-**dependent on:** | **has dependents:**
+**dependent on: data transfer** | **has dependents: integration**
 
 **List available files**
 
@@ -22,14 +22,14 @@ NEEDS_WORK
 
 See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/datamanagement/ngas-plugins)
 
-Source extractor `kickoff_source_extractor.py` to call `trigger_pipeline.py`
+Source extractor `src/datamanagement/ngas-plugins/kickoff_source_extractor.py` to call `src/integration/test-source-finding/test1-export-graph.py`
 
 **Catalogue Access**
 
 TopCat access TAP server at <http://202.127.29.97:8888/casda_vo_tools/tap>
 
 # Pipelines
-**dependent on:** | **has dependents:**
+**dependent on: data management** | **has dependents: integration**
 
 See [Pipeline-Interfaces.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Pipeline-Interfaces.txt)
 
