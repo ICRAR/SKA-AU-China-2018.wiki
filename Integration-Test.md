@@ -20,8 +20,9 @@ The preference is to have the completion of data transfer from Pawsey to local N
 
 **Verification**
 
-* examine data products via _topcat_
+* examine data products and compare with reference
 * test succeeds if data products as expected, otherwise fails
+* see separate use cases for details
 
 # Use cases
 Listed in order of priority
@@ -30,8 +31,9 @@ Listed in order of priority
 Initial target is to perform a source finding operation (see [pipelines functional test notes](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/Simple-integration-test.txt)).
 
 **Input**
-* a 512x512 pixel image with a single component at the centre, [src/pipelines/singleSource.fits](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/singleSource.fits)
-* parset for configuration, [src/pipelines/Simple_Selavy_Test/selavy-singleSource.in](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-singleSource.in)
+* a 512x512 pixel image with a single component at the centre, [`src/pipelines/singleSource.fits`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/singleSource.fits)
+* parset for configuration, [`src/pipelines/Simple_Selavy_Test/selavy-singleSource.in`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-singleSource.in)
+* input files are specified in [`src/pipelines/Simple_Selavy_Test/selavy-fits-list.txt`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-fits-list.txt) one file per line
 
 **Output**
 * components catalogue - text format
@@ -39,11 +41,13 @@ Initial target is to perform a source finding operation (see [pipelines function
 * island results also generated (not planning to use)
 
 **Expected result**
-* components catalogue - text format, [src/pipelines/Simple_Selavy_Test/selavy-results.components.txt](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-results.components.txt)
-* components catalogue - xml/VO format, [src/pipelines/Simple_Selavy_Test/selavy-results.components.xml](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-results.components.xml)
+* components catalogue - text format, as in [`src/pipelines/Simple_Selavy_Test/selavy-results.components.txt`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-results.components.txt)
+* components catalogue - xml/VO format, as in [`src/pipelines/Simple_Selavy_Test/selavy-results.components.xml`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-results.components.xml)
 
 **Pass when**
 The RA/Dec and flux values (flux_peak, flux_int) in the output files are the same as those in the expected result files (above).
+
+This can be examined by eye or include programatic comparison in test script.
 
 ## Continuum Image ASKAP
 
