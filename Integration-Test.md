@@ -74,6 +74,22 @@ Perform an imaging operation on askap data (see [pipelines functional test notes
 **Pass when**
 * Difference between image.askap.test.restored and image.askap.reference.restored.fits is zero. There is a script available [`src/pipelines/askap_imaging/imageComparison.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/src/pipelines/askap_imaging/imageComparison.py) that you run via "imageComparison.py --im1=image1.fits --im2=image2.fits" and it returns "PASS" if images are identical and "FAIL" otherwise.
 
+## MWA preparation (conversion/flagging) test
+
+**Integration entry point** 
+* Integration script TBD
+* Graph is run via ...
+
+**Input**
+* UVfits files at ...
+
+** Output**
+* Produces measurement sets as ...
+
+**Expected result**
+
+**Pass when**
+
 ## Continuum Image MWA
 Perform an imaging operation on MWA data.
 
