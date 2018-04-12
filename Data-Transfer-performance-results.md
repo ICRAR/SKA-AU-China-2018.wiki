@@ -22,16 +22,20 @@ Initial performance was:
 * single stream performance of 1.95 Gbps averae over 10 minutes with RTT of 271ms
 * performance peaking at around 2.4 Gbps single stream
 * performed parallel iperf3 tests
-** best seems to be -P12 (12 parallel streams) - 2.73Gbps from FE2 to master-SHAO
+* best seems to be -P12 (12 parallel streams) - 2.73Gbps from FE2 to master-SHAO
 
 ## Repeated tests on Thursday morning
 * -P12 from ASKAP NGAS host to master.SHAO achieved 1.04 Gbps
 * -P12 from FE1 to master.SHAO achieved 2.91Gbps
+* -P12 from ASKAP host improved to 2.66 Gbps after TCP kernel tuning at Pawsey end
 
 ## obsdownload tests performed - starting Wednesday afternoon
 * Single stream to master.SHAO achieves about 271 Mbps
 * 20 parallel transfers (-t 20) achieved 2.08 Gbps transfer over 1 minute
 * Repeated Thursday morning 1.8 Gbps over 7m20s transfer, 1.7Gbps over 1 minute (-t 20)
+
+## Future work
+* Check whether ASKAP kernel tuning has resulted in improved NGAS transfer speeds
 
 ## Bandwidth Graphs
 * AARNet graph of Pawsey interface
