@@ -5,5 +5,8 @@ Deliverable - software running inside the SHAO cluster - flagging (across time a
 
 ## WP 2.1.2 Imaging
 
+The point source ![](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/images/askap_continuum.png)
+
+The graph ![](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/common/images/askap_continuum_imaging_graph.png)
 
 ## WP 2.1.3 Source Finding
