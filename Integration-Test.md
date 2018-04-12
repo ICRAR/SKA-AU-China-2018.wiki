@@ -14,8 +14,7 @@ The test should run automatically and consists of the following main steps:
 **Transfer data from Pawsey to SHAO NGAS**
 
 * once file transfers are complete 'event' is fired to run NGAS plugin [`src/datamanagement/ngas-plugins/kickoff_source_extractor.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/datamanagement/ngas-plugins/kickoff_source_extractor.py)
-* this calls a wrapper [`<test>_export_graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/integration/code) to initiate **load data and process** passing the relevant `obs_publisher_did`s.
-* TOPCAT can be used to verify the existence of the transferred files in NGAS.
+* this calls a wrapper [`<test>_export_graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/integration/code) to initiate **load data and process** passing the relevant `obs_ids`.
 
 **Load data and process**
 
@@ -23,12 +22,11 @@ The `<test>_export_graph.py` script will:
 * download the nominated file(s) from NGAS identified by the given `obs_ids`
 * call processing task which will process the data files and archive results in NGAS
 * wait for the result(s) to be produced, [`wait_for_file`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/integration/code/integration_common/wait_for_file_drop.py)
-* TOPCAT can be used to verify the existence of the generated files in NGAS.
 
 **Verification**
 
 * examine data products and compare with reference
-* test succeeds if data products same as expected, otherwise fails
+* test succeeds if data products as expected, otherwise fails
 * see separate use cases for details
 
 # Use cases
@@ -52,7 +50,6 @@ Perform a source finding operation (see [pipelines functional test notes](https:
 **Expected result**
 * components catalogue - text format, as in [`src/pipelines/Simple_Selavy_Test/selavy-results.components.txt`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-results.components.txt)
 * components catalogue - xml/VO format, as in [`src/pipelines/Simple_Selavy_Test/selavy-results.components.xml`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/selavy-results.components.xml)
-* TOPCAT can be used to verify the existence of the catalogue files in NGAS.
 
 **Pass when**
 * The RA/Dec and flux values (flux_peak, flux_int) in the output files are the same as those in the expected result files (above).
@@ -66,17 +63,16 @@ Perform an imaging operation on askap data (see [pipelines functional test notes
 
 **Input**
 * Simulated visibilities for an ASKAP observation of a single-point-source field [`src/pipelines/askap_imaging/singleSource_Continuum.ms`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/askap_imaging/singleSource_Continuum.ms)
-* Generation script that creates parset and execution scripts [`src/pipelines/askap_imaging/generator_cimager.sh`]((https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/src/pipelines/askap_imaging/generator_cimager.sh)
+* Generation script that creates parset and execution scripts [`src/pipelines/askap_imaging/generator_cimager.sh`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/src/pipelines/askap_imaging/generator_cimager.sh)
 
 **Output**
-* TODO
-* TOPCAT can be used to verify the existence of the generated image files in NGAS.
+* Set of askapsoft images, named image.askap.test.fits, image.askap.test.restored.fits, psf.askap.test.fits, psf.image.askap.test.fits, residual.askap.test.fits, weights.askap.test.fits
 
 **Expected result**
-* TODO
+* image.askap.test.restored is the same as [`src/pipelines/askap_imaging/image.askap.reference.restored.fits`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/src/pipelines/askap_imaging/image.askap.reference.restored.fits)
 
 **Pass when**
-* TODO
+* Difference between image.askap.test.restored and image.askap.reference.restored.fits is zero. 
 
 ## Continuum Image MWA
 Perform an imaging operation on MWA data.
