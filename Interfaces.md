@@ -30,7 +30,7 @@ See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/da
 
 The following command will be used to pull data out of NGAS:
 
-`wget http://202.127.97.97:7777/RETRIEVE?file_id=<file_id>`
+`wget http://202.127.29.97:7777/RETRIEVE?file_id=<file_id>`
 
 (or any other similar command that creates the same HTTP request)
 
@@ -41,7 +41,7 @@ Different pipelines will require different files. They will know the file IDs fo
 Data will be pushed using the following command
 
 ```
- wget --post-file <filename_on_disk> --header 'Content-Type: <content-type>' http://202.127.97.97:7777/ARCHIVE?filename=<filename_on_NGAS>
+ wget --post-file <filename_on_disk> --header 'Content-Type: <content-type>' http://202.127.29.97:7777/ARCHIVE?filename=<filename_on_NGAS>
 ```
 
 (or any other similar command that creates the same HTTP request)
