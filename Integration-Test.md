@@ -15,6 +15,7 @@ The test should run automatically and consists of the following main steps:
 
 * once file transfers are complete 'event' is fired to run NGAS plugin [`src/datamanagement/ngas-plugins/kickoff_source_extractor.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/datamanagement/ngas-plugins/kickoff_source_extractor.py)
 * this calls a wrapper [`<test>_export_graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/integration/code) to initiate **load data and process** passing the relevant `obs_ids`.
+* TopCat can be used to verify the files are in NGAS. See [WP3](Work-Package-3-Data-Management)
 
 **Load data and process**
 
