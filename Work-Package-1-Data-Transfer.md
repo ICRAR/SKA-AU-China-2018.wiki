@@ -30,7 +30,7 @@ We split the deliverable into parts:
 * Retest
 
 # NGAS subscription for MWA to SHAO:
-* New plugin created: (ngamsMWA_SHAO_FilterPlugin.py)
+* New plugin created: [ngamsMWA_SHAO_FilterPlugin.py](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/datatransfer/ngamsMWA_SHAO_FilterPlugin/ngamsMWA_SHAO_FilterPlugin.py)
 * Subscription created on fe2.pawsey.org.au:
 `curl "http://fe2.pawsey.org.au:7777/SUBSCRIBE?priority=1&url=http://159.226.233.198:7777/ARCHIVE&subscr_id=fe02_to_shao&filter_plug_in=ngamsMWA_SHAO_FilterPlugin&start_date=2013-01-01T12:00:00.000&concurrent_threads=12" --user x:x`
 
