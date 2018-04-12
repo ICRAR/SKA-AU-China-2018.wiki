@@ -34,6 +34,12 @@ Initial performance was:
 * 20 parallel transfers (-t 20) achieved 2.08 Gbps transfer over 1 minute
 * Repeated Thursday morning 1.8 Gbps over 7m20s transfer, 1.7Gbps over 1 minute (-t 20)
 
+## NGAS Transfer speeds to SHAO
+* ASKAP reported ~ 500Mbps throughput towards SHAO before the workshop
+* MWA NGAS transferrs started working on Thursday afternoon. about 1.209bps
+* 108833648 kBytes * 8 bits / 720 sec = 1209262 kbps
+* Future work: see whether ASKAP NGAS transfers have improved speed after the kernel tuning
+
 ## Future work
 * Check whether ASKAP kernel tuning has resulted in improved NGAS transfer speeds
 
