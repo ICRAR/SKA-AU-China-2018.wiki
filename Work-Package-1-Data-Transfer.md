@@ -36,7 +36,7 @@ We split the deliverable into parts:
 
 # NGAS Trigger:
 * Trigger logic:
-`file arrives in SHAO NGAS
+```file arrives in SHAO NGAS
 NGAS triggers archive event handler passing file_id and file_version
 Determine if file is MWA or ASKAP
 
@@ -62,7 +62,7 @@ elseif askap:
    mark file as being received in local data structure
    if this was the last file:
       insert obscore record into shaoska database
-`
+```
 
 See Also:
 [Data-Transfer-performance-results](Data-Transfer-performance-results)
