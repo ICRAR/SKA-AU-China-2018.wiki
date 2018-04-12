@@ -18,8 +18,8 @@ We split the deliverable into parts:
 
 # Network Remediation
 ## SHAO
-* Kernel Parameters / TCP windows were adequate
-* Multiple firewall were required to allow for testing with iperf
+* Kernel Parameters / TCP windows were optimised for long haul transfers
+* Multiple firewall rules were required to be changed to allow for testing with iperf
 
 ## Pawsey / MWA
 * Set optimised kernel parameters for TCP window size, etc. An update at Pawsey had inadvertently reset these values to default
