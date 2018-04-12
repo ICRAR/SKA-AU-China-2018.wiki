@@ -23,8 +23,8 @@ See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/da
 
 1. WP2 will provide a simple script for each of the pipelines that can be invoked by NGAS to kick off their execution when necessary.
 2. A piece of code attached to NGAS will be responsible for determining when all the data needed by a given pipeline is available and invoking the script.
-3. In the case of the source extraction pipeline, this code will be developed by WP3. The file ID for the individual image that needs to be source-extracted will be passed down as an argument to the pipeline script that needs to be invoked. In particular the `kickoff_source_extractor.py` plugin will call `src/integration/test-source-finding/test1-export-graph.py` to test that this functionality works.
-4. In the case of the MWA imagining pipeline, this code will be developed by WP1, and the MWA observation ID together with the list of all file IDS for that observation will be passed down as an argument.
+3. In the case of the source extraction pipeline, this code will be developed by WP3. The file ID for the individual image that needs to be source-extracted will be passed down as a command-line argument to the pipeline script that needs to be invoked. In particular the `kickoff_source_extractor.py` plugin will call `src/integration/test-source-finding/test1-export-graph.py` to test that this functionality works.
+4. In the case of the MWA imagining pipeline, this code will be developed by WP1, and the MWA observation ID together with the list of all file IDS for that observation will be passed down as command line arguments.
 
 ### Pipeline pulling data out of NGAS
 
