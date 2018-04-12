@@ -10,11 +10,11 @@ We split the deliverable into parts:
 
 # Network testing
 ## MWA
-* iperf
-* obsdownload
+* iperf 1.95 Gbps (1 stream) up to 2.9 Gbps (12 streams)
+* obsdownload (from SHAO) 2.08 Gbps (20 streams)
 
 ## ASKAP
-* iperf
+* iperf 1.04 Gbps, then after tuning 2.6 Gps (12 streams) 
 
 # Network Remediation
 ## SHAO
@@ -63,6 +63,17 @@ elseif askap:
    if this was the last file:
       insert obscore record into shaoska database
 ```
+
+# Not Achieved in Workshop:
+* NGAS trigger is not complete, but there are no blockers to finishing this. Just time and effort.
+* Monitoring of transfer and getting statistics
+
+# Future work:
+* Complete NGAS trigger
+* Develop more useful NGAS MWA subscription trigger- currently only sending fixed list from Slava
+* Look into ways of building in realtime monitoring into NGAS 
+* Analyse/test different techniques to transfer files via NGAS - e.g. bbcp, UDP, etc
+
 
 See Also:
 [Data-Transfer-performance-results](Data-Transfer-performance-results)
