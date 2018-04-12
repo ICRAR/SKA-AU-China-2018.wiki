@@ -35,6 +35,6 @@ Initial performance was:
 
 ## Bandwidth Graphs
 * AARNet graph of Pawsey interface
-![AARNet Graph](/tree/master/files/WP1-datatransfer/pawsey_p12_iperf.png)
+![AARNet Graph](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/WP1-datatransfer/pawsey_p12_iperf.png)
 * SHAU Graphs of upstream interface utilisation 24 hours to Thursday morning
-![SHAO Graph](/tree/master/files/WP1-datatransfer/20180412.PNG)
+![SHAO Graph](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/files/WP1-datatransfer/20180412.PNG)
