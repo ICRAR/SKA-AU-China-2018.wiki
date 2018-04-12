@@ -33,3 +33,6 @@ Initial performance was:
 * 20 parallel transfers (-t 20) achieved 2.08 Gbps transfer over 1 minute
 * Repeated Thursday morning 1.8 Gbps over 7m20s transfer, 1.7Gbps over 1 minute (-t 20)
 
+## Bandwidth Graphs
+* AARNet graph of Pawsey interface
+* SHAU Graphs of upstream interface utilisation 24 hours to Thursday morning
