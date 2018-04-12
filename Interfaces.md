@@ -10,9 +10,8 @@ It is important that _any_ changes to the interfaces are documented here _before
 * There will be an archive_event trigger (currently a WIP) in the SHAO NGAS server which will, once all files for an observation have arrived, trigger the ASKAP or MWA pipelines. Specifically it will execute the appropriate bash script and pass the observation identifier as well as the list of files that the observation needs.
 
 # Data Management
-NEEDS_WORK
 
-**dependent on: data transfer** | **has dependents: integration**
+**dependent on: data transfer, pipeline** | **has dependents: integration, pipeline**
 
 **List available files**
 
