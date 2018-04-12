@@ -14,6 +14,10 @@ NEEDS_WORK
 
 **dependent on:** | **has dependents:**
 
+**List available files**
+
+`wget -O /dev/stdout 'http://159.226.233.198:7777/QUERY?query=files_list&format=list'`
+
 **Trigger processing**
 
 See [ngas plugins](https://github.com/ICRAR/SKA-AU-China-2018/tree/master/src/datamanagement/ngas-plugins)
