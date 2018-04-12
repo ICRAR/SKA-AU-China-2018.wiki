@@ -33,7 +33,9 @@ The `<test>_export_graph.py` script will:
 Listed in order of priority
 
 ## Source Finding
-Initial target is to perform a source finding operation (see [pipelines functional test notes](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/Simple-integration-test.txt)).
+Perform a source finding operation (see [pipelines functional test notes](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/Simple-integration-test.txt)).
+
+**Integration entry point** [`src/integration/code/sf-test1-export-graph.py`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/integration/code/sf-test1-export-graph.py)
 
 **Input**
 * a 512x512 pixel image with a single component at the centre, [`src/pipelines/singleSource.fits`](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/pipelines/Simple_Selavy_Test/singleSource.fits)
