@@ -73,7 +73,7 @@ elseif askap:
 * Develop more useful NGAS MWA subscription trigger- currently only sending fixed list from Slava
 * Look into ways of building in realtime monitoring into NGAS 
 * Analyse/test different techniques to transfer files via NGAS - e.g. bbcp, UDP, etc
-
+* Perform testing in a more controlled environment to minimise confounding factors
 
 See Also:
 [Data-Transfer-performance-results](Data-Transfer-performance-results)
