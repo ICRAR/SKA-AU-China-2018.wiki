@@ -23,8 +23,8 @@ To interactively access data we recommend either [Aladin](http://aladin.u-strasb
 
 For automated access use the [retrieve_data_product.py](https://github.com/ICRAR/SKA-AU-China-2018/blob/master/src/datamanagement/retrieve_data_product.py) sample script to find and download a file. 
 
-Usage:
-`usage: retrieve_data_product.py [-h] file_id destination_directory
+`
+usage: retrieve_data_product.py [-h] file_id destination_directory
 
 Check for a deposited file_id in NGAS and download it if present
 
@@ -34,5 +34,6 @@ positional arguments:
                         The directory where the resulting files will be stored
 
 optional arguments:
-  -h, --help            show this help message and exit`
+  -h, --help            show this help message and exit
+`
 
