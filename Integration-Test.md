@@ -70,6 +70,7 @@ Perform an imaging operation on askap data (see [pipelines functional test notes
 
 **Output**
 * TODO
+* TOPCAT can be used to verify the existence of the generated image files in NGAS.
 
 **Expected result**
 * TODO
